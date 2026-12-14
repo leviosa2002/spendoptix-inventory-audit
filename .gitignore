@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# keep the raw assignment brief local, out of the submission
+Assignment.txt

@@ -1,0 +1,17 @@
+row,brand,property,site_or_app_raw,platform_raw,platform_clean,environment_raw,environment_clean,environment_ambiguous,media_type,reach_m,floor_cpm_inr,language_primary,language_extra,is_walled_garden,programmatic_open,dedupe_group,quality_flags
+1,JioHotstar,JioHotstar,JioHotstar,Mobile OTT,Mobile OTT (ambiguous),"App, OTT",App|OTT,Y,Video,330,218,Hindi,English,N,Unknown,JioHotstar,environment_ambiguous_combined; brand_has_multiple_rows
+2,JioHotstar,JioHotstar,JioHotstar,CTV,CTV,CTV,CTV,N,Video,130.4,260,Hindi,English,N,Unknown,JioHotstar,brand_has_multiple_rows
+3,Meta,facebook.com,facebook.com,Web,Web,Web/mWeb,Web|mWeb,Y,Display,315,80,English,,Y,N,Meta,walled_garden_not_open_programmatic; environment_ambiguous_combined; brand_has_multiple_rows
+4,Meta,whatsapp.com,whatsapp.com,Web,Web,Web/mWeb,Web|mWeb,Y,Display,45,150,English,,Y,N,Meta,walled_garden_not_open_programmatic; environment_ambiguous_combined; brand_has_multiple_rows
+5,Netflix,Netflix,Netflix,CTV,CTV,CTV,CTV,N,Video,30,650,Hindi,English,N,Unknown,Netflix,
+6,Dainik Bhaskar,bhaskar.com,bhaskar.com,Web,Web,Web/mWeb,Web|mWeb,Y,Display,31.5,60,Marathi,,N,Unknown,Dainik Bhaskar,environment_ambiguous_combined; brand_has_multiple_rows; round_default_floor_60
+7,Dainik Bhaskar,Dainik Bhaskar (app),Dainik Bhaskar,App,App,App,App,N,Display,22.5,60,Hindi,,N,Unknown,Dainik Bhaskar,brand_has_multiple_rows; round_default_floor_60
+8,Zee News,Zee News (app),Zee News,App,App,App,App,N,Display,9,60,Punjabi,,N,Unknown,Zee News,language_brand_mismatch; round_default_floor_60
+9,NDTV,ndtv.com,ndtv.com,Web,Web,Web/mWeb,Web|mWeb,Y,Display,45,80,English,,N,Unknown,NDTV,environment_ambiguous_combined; brand_has_multiple_rows
+10,NDTV,ndtv.in,ndtv.in,Web,Web,Web/mWeb,Web|mWeb,Y,Display,18,60,English,,N,Unknown,NDTV,environment_ambiguous_combined; brand_has_multiple_rows; round_default_floor_60
+11,NDTV,NDTV (app),NDTV,App,App,App,App,N,Display,12.2,80,English,Hindi,N,Unknown,NDTV,brand_has_multiple_rows
+12,Way2News,Way2News,Way2News,App,App,App,App,N,Display,13.5,60,Telugu,,N,Unknown,Way2News,brand_has_multiple_rows; round_default_floor_60
+13,Way2News,Way2News (app),Way2News - Short News App,Mobile OTT,Mobile OTT (ambiguous),"App, OTT",App|OTT,Y,Video,10,60,Telugu,Tamil; Hindi,N,Unknown,Way2News,environment_ambiguous_combined; brand_has_multiple_rows; plus_sign_format; round_default_floor_60
+14,Dailyhunt,dailyhunt.in,dailyhunt.in,Web,Web,Web/mWeb,Web|mWeb,Y,Display,13.5,60,Multilingual,,N,Unknown,Dailyhunt,environment_ambiguous_combined; non_actionable_language; round_default_floor_60
+15,Roblox,Roblox (app),Roblox,App,App,App,App,N,Display,7.2,60,English,,N,Unknown,Roblox,round_default_floor_60; content_quality_review
+16,SarkariResult,sarkariresult.com,sarkariresult.com,Web,Web,Web/mWeb,Web|mWeb,Y,Display,27,60,Hindi,,N,Unknown,SarkariResult,environment_ambiguous_combined; round_default_floor_60; content_quality_review

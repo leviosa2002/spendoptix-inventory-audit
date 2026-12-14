@@ -1,0 +1,13 @@
+dimension,segment,share_pct
+Gender,Male,62
+Gender,Female,38
+Age,18-24,18
+Age,25-34,26
+Age,35-44,24
+Age,45-54,14
+Age,55+,18
+Household income,Premium (INR 100000+),4
+Household income,Upper-Middle (INR 60000-99999),12
+Household income,Middle (INR 30000-59999),27
+Household income,Lower-Middle (INR 15000-29999),33
+Household income,Value (under INR 15000),25
